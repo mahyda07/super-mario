@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.asm text eol=lf
+*.inc text eol=lf
+*.COM binary

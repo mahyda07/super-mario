@@ -1,0 +1,13 @@
+# build leftovers
+*.lst
+*.map
+*.o
+
+# editor and OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# NOTE: MARIO.COM is NOT ignored on purpose, the submission needs it.
