@@ -38,7 +38,8 @@ The program is one build, split into three parts. Each teammate owns one file.
 
 `STUDY_GUIDE.md` lists every function with a one-line purpose.
 
-What You Need To Do
+
+## What You Need To Do
 
 Clone this repository.
 
@@ -51,6 +52,7 @@ Whenever you update your file, commit and push your changes.
 Make at least 4–5 meaningful commits documenting your actual contributions.
 
 Important: Do not edit another member's file or the shared files without discussing it with the group.
+
 
 ## Team workflow
 1. `git pull` before you start working.
