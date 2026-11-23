@@ -1,7 +1,7 @@
 # Super Mario Engine
 
 **EL2003 Computer Organization and Assembly Language - Semester Project**
-FAST-NUCES Chiniot-Faisalabad | Group #01 | Tayyba, Mahida, Sana
+
 
 A Super Mario style platformer written in 16-bit x86 assembly (NASM). It runs as a DOS `.COM` program in DOSBox, in VGA mode 13h (320x200, 256 colours), with an off-screen frame buffer, custom keyboard and timer interrupts, 8.8 fixed-point physics, enemies, blocks, power-ups and a full game-state machine.
 
