@@ -53,6 +53,6 @@ The program is one build, split into three parts. Each teammate owns one file.
 ## Team
 | Name | GitHub | Part |
 |---|---|---|
-| Mahida | @mahyda07 | (fill in) |
+| Mahida | @mahyda07 | 1 |
 | Tayyba | (fill in) | (fill in) |
 | Sana | (fill in) | (fill in) |
