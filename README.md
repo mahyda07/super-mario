@@ -67,8 +67,8 @@ Important: Do not edit another member's file or the shared files without discuss
 5. Make sure `make` still builds before you push.
 
 ## Team
-| Name | GitHub | Part |
-|---|---|---|
-| Mahida | @mahyda07 | 1 |
-| Tayyba | (fill in) | (fill in) |
-| Sana | (fill in) | (fill in) |
+| Name | GitHub | Part | Module |
+|---|---|---|---|
+| Mahida | [Mahida Nayyar](https://github.com/mahyda07) | 1 | 2,3,4,5,7,8,13 |
+| Tayyba | [Tayyba Fatima](https://github.com/tayybafatima-08) | 2 |  |
+| Sana | [Sana Irfan](https://github.com/f250594-stack⁠) | 3 | |
