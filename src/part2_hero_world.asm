@@ -1,6 +1,6 @@
 ; =====================================================================
 ; PART 2 - HERO & WORLD INTERACTION
-; Owner   : Member 2   (write your name here)
+; Owner   : Member 2   (Tayyba Fatima)
 ; Contains: Modules 9,10,6 (hero physics, collision, camera), rectangle overlap, 12 (blocks, coins, mushroom), score pop-ups; data: hero vars, mushroom table, popup table
 ; Part of the single program built from src/mario.asm (see README.md).
 ; Do NOT add org/bits/cpu here; do NOT reorder includes in mario.asm.
