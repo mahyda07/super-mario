@@ -2,7 +2,6 @@
 
 **EL2003 Computer Organization and Assembly Language - Semester Project**
 
-
 A Super Mario style platformer written in 16-bit x86 assembly (NASM). It runs as a DOS `.COM` program in DOSBox, in VGA mode 13h (320x200, 256 colours), with an off-screen frame buffer, custom keyboard and timer interrupts, 8.8 fixed-point physics, enemies, blocks, power-ups and a full game-state machine.
 
 ## Build and run (Fedora)
@@ -136,6 +135,6 @@ Important: Do not edit another member's file or the shared files without discuss
 ## Team
 | Name | Roll number | GitHub | Part | Modules built |
 |---|---|---|---|---|
-| Mahida Nayyar | `[ROLL NUMBER]` | [mahyda07](https://github.com/mahyda07) | 1 | 2, 3, 4, 5, 7, 8, 13 |
-| Tayyba Fatima | `[ROLL NUMBER]` | [tayybafatima-08](https://github.com/tayybafatima-08) | 2 | 6, 9, 10, 12 |
-| Sana Irfan | `[ROLL NUMBER]` | [Sana Irfan](https://github.com/f250594-stack⁠) | 3 | 11, 14, 15 |
+| Mahida Nayyar | `[25F-0795]` | [mahyda07](https://github.com/mahyda07) | 1 | 2, 3, 4, 5, 7, 8, 13 |
+| Tayyba Fatima | `[25F-0780]` | [tayybafatima-08](https://github.com/tayybafatima-08) | 2 | 6, 9, 10, 12 |
+| Sana Irfan | `[25F-0594]` | [Sana Irfan](https://github.com/f250594-stack⁠) | 3 | 11, 14, 15 |
