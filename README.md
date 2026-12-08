@@ -51,7 +51,7 @@ nasm -f bin src\mario.asm -o MARIO.COM -i src\
 Debug keys are the only non-gameplay keys listed in this section.
 
 ## Memory layout
-The `.COM` program runs in one 64 KB memory block. At startup, DOS call `INT 21h AH=4Ah` shrinks the program block to `64 KB` (1000h paragraphs). The game then calls `INT 21h AH=48h` to reserve a separate `64,000-byte` block: `4000h` paragraphs, or `320 x 200` bytes. DOS returns the segment in `fb_seg`.
+The `.COM` program runs in one 64 KB memory block. At startup, DOS call `INT 21h AH=4Ah` shrinks the program block to `64 KB` (1000h paragraphs). The game then calls `INT 21h AH=48h` to reserve a separate `64,000-byte` block: `4000` paragraphs, or `320 x 200` bytes. DOS returns the segment in `fb_seg`.
 
 Drawing is performed off-screen into this allocated frame-buffer segment, and the whole buffer is copied to VGA segment `A000h` with mode 13h graphics enabled. This is not an in-place video-memory drawing area; `A000h` is the 320x200 screen destination while `fb_seg` is the off-screen frame buffer.
 
